@@ -1,0 +1,25 @@
+# Local planning, prototype & report files
+Single-Exam Adaptive Revision & Weak-Topic Drill — Product & Technical Spec.pdf
+Smart Revision Timetable - Product & Technical Plan.pdf
+Tempo — Smart Exam Timetabling UI_UX Prototype.html
+Tempo - App Build Report.pdf
+
+# Gradle / Kotlin / Android
+*.iml
+.gradle/
+.kotlin/
+local.properties
+.idea/
+.DS_Store
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jks
+*.keystore
