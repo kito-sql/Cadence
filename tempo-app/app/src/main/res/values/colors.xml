@@ -1,0 +1,5 @@
+<resources>
+    <color name="tempo_bg">#FFFFFF</color>
+    <color name="tempo_bg_dark">#0F1012</color>
+    <color name="launcher_bg">#121212</color>
+</resources>

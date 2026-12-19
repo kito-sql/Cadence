@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Tempo</string>
+    <string name="channel_reminders">Daily plan</string>
+    <string name="channel_reminders_desc">A daily reminder with today\'s revision sessions</string>
+    <string name="channel_focus">Focus timer</string>
+    <string name="channel_focus_desc">Tells you when a focus session ends</string>
+</resources>
